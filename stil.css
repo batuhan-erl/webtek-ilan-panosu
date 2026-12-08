@@ -76,3 +76,25 @@ footer {
   padding: 1.25rem;
   color: var(--ana-koyu);
 }
+
+#ilanlar {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  #ilanlar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.kart {
+  border: 1px solid var(--sinir);
+  border-radius: 8px;
+  padding: 1rem;
+  background-color: var(--ana-acik);
+}
